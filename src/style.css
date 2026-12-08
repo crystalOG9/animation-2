@@ -1,0 +1,52 @@
+:root {
+  --water-top: #02050c;
+  --water-bot: #010205;
+  --water: linear-gradient(180deg, var(--water-top) 0%, var(--water-bot) 100%);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--water) 0 0 / 100% 100vh no-repeat var(--water-bot);
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+body {
+  min-width: 320px;
+  overflow-x: clip;
+  background: var(--water-bot);
+}
+
+.webgl {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: none;
+  z-index: 1;
+  touch-action: pan-y;
+}
+
+@media (pointer: coarse) {
+  .webgl {
+    height: 100vh;
+    height: 100lvh;
+  }
+}
+
+.scroll-proxy {
+  position: relative;
+  width: 100%;
+  height: 1330vh;
+  pointer-events: none;
+}
